@@ -1,0 +1,101 @@
+{
+  "summary": [
+    {
+      "id": 1,
+      "totalUsers": 18420,
+      "activeSessions": 3421,
+      "apiRequests24h": 12840000,
+      "errorLogs24h": 1842,
+      "systemHealthPercent": 99.2,
+      "memoryUsagePercent": 62,
+      "requestsLine": [
+        { "name": "Mon", "value": 9200000 },
+        { "name": "Tue", "value": 10100000 },
+        { "name": "Wed", "value": 11800000 },
+        { "name": "Thu", "value": 11200000 },
+        { "name": "Fri", "value": 12840000 },
+        { "name": "Sat", "value": 6400000 },
+        { "name": "Sun", "value": 5100000 }
+      ],
+      "orgUsageBars": [
+        { "name": "Northwind", "value": 38 },
+        { "name": "Acme Corp", "value": 27 },
+        { "name": "Globex", "value": 18 },
+        { "name": "Initech", "value": 11 },
+        { "name": "Umbrella", "value": 6 }
+      ],
+      "statusSlices": [
+        { "name": "Healthy", "value": 72 },
+        { "name": "Degraded", "value": 21 },
+        { "name": "Critical", "value": 7 }
+      ]
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": 1,
+      "title": "API rate limit adjusted",
+      "detail": "Policy pack v3 applied to enterprise tier",
+      "time": "2026-05-13T09:12:00Z",
+      "variant": "info"
+    },
+    {
+      "id": 2,
+      "title": "New organization onboarded",
+      "detail": "Globex — 420 seats provisioned",
+      "time": "2026-05-13T08:44:00Z",
+      "variant": "success"
+    },
+    {
+      "id": 3,
+      "title": "Elevated error rate",
+      "detail": "Payments service — 5xx spike detected",
+      "time": "2026-05-13T08:05:00Z",
+      "variant": "warning"
+    },
+    {
+      "id": 4,
+      "title": "Security scan completed",
+      "detail": "No critical findings",
+      "time": "2026-05-13T07:30:00Z",
+      "variant": "success"
+    },
+    {
+      "id": 5,
+      "title": "Maintenance window scheduled",
+      "detail": "May 18, 02:00–03:00 UTC",
+      "time": "2026-05-12T18:10:00Z",
+      "variant": "info"
+    }
+  ],
+  "monitoringRecords": [
+    { "id": 1, "userName": "Ava Chen", "organization": "Northwind", "apiUsage": 18420, "status": "active", "lastActive": "2026-05-13T10:22:11Z" },
+    { "id": 2, "userName": "Noah Patel", "organization": "Acme Corp", "apiUsage": 16203, "status": "active", "lastActive": "2026-05-13T10:20:02Z" },
+    { "id": 3, "userName": "Mia Rossi", "organization": "Globex", "apiUsage": 9420, "status": "warning", "lastActive": "2026-05-13T09:58:44Z" },
+    { "id": 4, "userName": "Liam Okafor", "organization": "Initech", "apiUsage": 12880, "status": "active", "lastActive": "2026-05-13T10:21:55Z" },
+    { "id": 5, "userName": "Sophia Nguyen", "organization": "Umbrella", "apiUsage": 3100, "status": "blocked", "lastActive": "2026-05-12T14:11:09Z" },
+    { "id": 6, "userName": "Ethan Brooks", "organization": "Northwind", "apiUsage": 20110, "status": "active", "lastActive": "2026-05-13T10:19:18Z" },
+    { "id": 7, "userName": "Isabella Gomez", "organization": "Acme Corp", "apiUsage": 15440, "status": "active", "lastActive": "2026-05-13T10:15:40Z" },
+    { "id": 8, "userName": "Lucas Meyer", "organization": "Globex", "apiUsage": 8720, "status": "active", "lastActive": "2026-05-13T09:40:12Z" },
+    { "id": 9, "userName": "Charlotte Singh", "organization": "Initech", "apiUsage": 11920, "status": "warning", "lastActive": "2026-05-13T08:22:33Z" },
+    { "id": 10, "userName": "James Walker", "organization": "Northwind", "apiUsage": 17650, "status": "active", "lastActive": "2026-05-13T10:22:01Z" },
+    { "id": 11, "userName": "Amelia Park", "organization": "Umbrella", "apiUsage": 4200, "status": "active", "lastActive": "2026-05-13T07:55:00Z" },
+    { "id": 12, "userName": "Benjamin Silva", "organization": "Acme Corp", "apiUsage": 14330, "status": "active", "lastActive": "2026-05-13T10:10:29Z" },
+    { "id": 13, "userName": "Harper Kim", "organization": "Globex", "apiUsage": 9950, "status": "active", "lastActive": "2026-05-13T10:18:47Z" },
+    { "id": 14, "userName": "Henry Carter", "organization": "Initech", "apiUsage": 13200, "status": "warning", "lastActive": "2026-05-13T06:12:50Z" },
+    { "id": 15, "userName": "Evelyn Diaz", "organization": "Northwind", "apiUsage": 18990, "status": "active", "lastActive": "2026-05-13T10:21:12Z" },
+    { "id": 16, "userName": "Alexander Reed", "organization": "Acme Corp", "apiUsage": 11020, "status": "active", "lastActive": "2026-05-13T09:05:18Z" },
+    { "id": 17, "userName": "Abigail Foster", "organization": "Globex", "apiUsage": 7600, "status": "blocked", "lastActive": "2026-05-11T11:40:00Z" },
+    { "id": 18, "userName": "Daniel Hughes", "organization": "Umbrella", "apiUsage": 5400, "status": "active", "lastActive": "2026-05-13T10:02:44Z" },
+    { "id": 19, "userName": "Emily Watson", "organization": "Northwind", "apiUsage": 21040, "status": "active", "lastActive": "2026-05-13T10:22:30Z" },
+    { "id": 20, "userName": "Michael Torres", "organization": "Initech", "apiUsage": 10110, "status": "active", "lastActive": "2026-05-13T10:00:00Z" },
+    { "id": 21, "userName": "Elizabeth Moore", "organization": "Acme Corp", "apiUsage": 16780, "status": "warning", "lastActive": "2026-05-13T09:12:22Z" },
+    { "id": 22, "userName": "David Martin", "organization": "Globex", "apiUsage": 8900, "status": "active", "lastActive": "2026-05-13T10:17:09Z" },
+    { "id": 23, "userName": "Sofia Andersson", "organization": "Northwind", "apiUsage": 19220, "status": "active", "lastActive": "2026-05-13T10:19:51Z" },
+    { "id": 24, "userName": "Joseph Clark", "organization": "Umbrella", "apiUsage": 2800, "status": "warning", "lastActive": "2026-05-13T05:30:00Z" },
+    { "id": 25, "userName": "Victoria Scott", "organization": "Initech", "apiUsage": 12550, "status": "active", "lastActive": "2026-05-13T10:14:33Z" },
+    { "id": 26, "userName": "Andrew Lewis", "organization": "Acme Corp", "apiUsage": 13900, "status": "active", "lastActive": "2026-05-13T10:11:02Z" },
+    { "id": 27, "userName": "Grace Young", "organization": "Globex", "apiUsage": 9100, "status": "active", "lastActive": "2026-05-13T09:48:19Z" },
+    { "id": 28, "userName": "Ryan Hall", "organization": "Northwind", "apiUsage": 20500, "status": "active", "lastActive": "2026-05-13T10:22:40Z" }
+  ]
+}

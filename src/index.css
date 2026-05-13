@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    @apply antialiased;
+  }
+  body {
+    @apply m-0 min-h-svh bg-slate-100 text-slate-800;
+  }
+  #root {
+    @apply min-h-svh;
+  }
+}
+
+/* Global scrollbars — slate theme to match the app */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(148 163 184) rgb(241 245 249);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgb(241 245 249);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgb(148 163 184);
+  border-radius: 9999px;
+  border: 2px solid rgb(241 245 249);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgb(100 116 139);
+}
+
+*::-webkit-scrollbar-corner {
+  background: rgb(241 245 249);
+}
